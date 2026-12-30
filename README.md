@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 139 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 139 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -48,7 +48,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 10 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **116** |
+| **Total** | **139** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
