@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 118 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 119 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -32,7 +32,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 
 | Topic | Papers |
 |---|---|
-| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 8 |
+| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 9 |
 | [Black holes in higher dimensions](#black-holes-in-higher-dimensions) | 9 |
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
@@ -54,6 +54,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Cosmic censorship and inner horizons
 
+- [The quantum energy flux at the inner horizon of Kerr black holes on the rotation axis](https://github.com/arhancanli/quantavane-kerr-inner-horizon) ([PDF](https://github.com/arhancanli/quantavane-kerr-inner-horizon/blob/HEAD/paper/main.pdf)). For a free massless scalar field on Kerr black holes, on the rotation axis: a short form of the known sum over modes for the energy flux at the inner horizon; it is negative near both ends of the spin range and vanishes for at most finitely many spins. The step to the stress tensor in the Unruh state uses preprints of other authors. No back-reaction. *Partly computer-assisted.* Version 1.0, December 2026.
 - [Inner horizons of nearly extremal Reissner-Nordström-de Sitter black holes: classically regular, quantum mechanically singular](https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum/blob/HEAD/paper/main.pdf)). Close to extremal charge, for one free scalar field with mass: classical solutions are continuously differentiable up to the inner horizon, and the renormalised stress tensor diverges there like 1/V², with a strength given by the net power that the hole absorbs. The background is fixed; back-reaction is not computed. Version 1.0, December 2026.
 - [Slowly decaying gravitational and electromagnetic modes of near-extremal Reissner-Nordström-de Sitter black holes](https://github.com/arhancanli/quantavane-near-extremal-gravitational-modes) ([PDF](https://github.com/arhancanli/quantavane-near-extremal-gravitational-modes/blob/HEAD/paper/main.pdf)). Close to extremal charge the slowly decaying coupled gravitational and electromagnetic modes are exactly those predicted by Ó. Dias, H. Reall and J. Santos in 2018. With published theorems on the linearised equations it follows that small smooth perturbations are C² at the Cauchy horizon in a suitable gauge. Linear perturbations only; the range of charges is not explicit. Version 1.0, December 2026.
 - [The quantum stress tensor at the inner horizon of Kerr-de Sitter black holes](https://github.com/arhancanli/quantavane-kerr-de-sitter-inner-horizon) ([PDF](https://github.com/arhancanli/quantavane-kerr-de-sitter-inner-horizon/blob/HEAD/paper/main.pdf)). For a free scalar field on Kerr-de Sitter black holes: an exact identity and exponential decay for the terms of the mode sum of C. Klein, M. Soltani, M. Casals and S. Hollands for the stress tensor at the inner horizon, and positivity of the sum close to the limit in which the inner and the event horizon merge. Convergence at every angle and the link to the stress tensor use theorems of a preprint of P. Hintz. Version 1.0, December 2026.
