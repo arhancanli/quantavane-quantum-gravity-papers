@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 119 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 120 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -46,7 +46,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Vacuum energy](#vacuum-energy) | 3 |
 | [Loop quantum gravity](#loop-quantum-gravity) | 11 |
 | [Causal sets](#causal-sets) | 12 |
-| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 6 |
+| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 7 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
 | **Total** | **116** |
 
@@ -206,6 +206,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Sums over spacetimes and solvable models
 
+- [Which quantum cosmological billiards have exactly one evolution?](https://github.com/arhancanli/quantavane-quantum-billiards-evolution) ([PDF](https://github.com/arhancanli/quantavane-quantum-billiards-evolution/blob/HEAD/paper/main.pdf)). For homogeneous universes whose quantum constraint is a wave operator with exponential walls of both signs: a sufficient condition for exactly one self-adjoint extension, and a condition for infinite deficiency indices. Applications to products of round spheres, hyperbolic spaces and tori in 4 to 11 spacetime dimensions and to homogeneous models of eleven-dimensional supergravity. The full system of walls of supergravity stays open. Version 1.0, December 2026.
 - [The quantum mixmaster universe has exactly one evolution with a scalar field as clock](https://github.com/arhancanli/quantavane-quantum-mixmaster) ([PDF](https://github.com/arhancanli/quantavane-quantum-mixmaster/blob/HEAD/paper/main.pdf)). The Wheeler-DeWitt operator of the full diagonal Bianchi IX universe with a massless scalar field as clock is essentially self-adjoint, so the equation alone fixes the evolution. The same holds for all diagonal Bianchi models of class A with negative cosmological constant, and for type IX with perfect fluids, −1/3 < w ≤ 1, as additional matter. Homogeneous models only; nothing is said about the absence of a singularity. Version 1.0, December 2026.
 - [When does a homogeneous quantum universe have exactly one evolution?](https://github.com/arhancanli/quantavane-unique-quantum-cosmology) ([PDF](https://github.com/arhancanli/quantavane-unique-quantum-cosmology/blob/HEAD/paper/main.pdf)). In Wheeler-DeWitt theory, a criterion for exactly one self-adjoint extension of the constraint operator of homogeneous universes. With a free scalar field as clock and Λ = 0, exactly one for Bianchi types I, II, VI₀ and VII₀ and infinitely many for VIII; for Λ > 0 infinitely many for all six types. Type IX with Λ = 0 has exactly one as well; that proof is in the paper on the mixmaster universe above. Version 1.1, December 2026.
 - [The mean volume in simplicial quantum gravity on an unrecognisable four-manifold is not a computable number](https://github.com/arhancanli/quantavane-computability-of-gravity-sums) ([PDF](https://github.com/arhancanli/quantavane-computability-of-gravity-sums/blob/HEAD/paper/main.pdf)). In a regulated sum over the triangulations of one closed four-manifold, the mean volume is a computable number if and only if an algorithm can recognise the manifold. For the sum over all closed four-manifolds it is computable. No continuum limit is treated. *Only abstract lemmas in Lean 4.* Version 1.2, December 2026.
