@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the single papers; each repository has its own citation file. To cite the list itself, use the entry below."
+title: "Quantavane: papers on quantum gravity and black holes (index)"
+type: dataset
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-30
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-quantum-gravity-papers"
