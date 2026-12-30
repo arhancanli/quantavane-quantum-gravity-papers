@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 134 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 135 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -33,7 +33,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | Topic | Papers |
 |---|---|
 | [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 11 |
-| [Black holes in higher dimensions](#black-holes-in-higher-dimensions) | 9 |
+| [Black holes in higher dimensions](#black-holes-in-higher-dimensions) | 10 |
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
@@ -68,6 +68,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Black holes in higher dimensions
 
+- [Instability of five-dimensional anti-de Sitter space in high Sobolev norms](https://github.com/arhancanli/quantavane-ads5-instability-high-norms) ([PDF](https://github.com/arhancanli/quantavane-ads5-instability-high-norms/blob/HEAD/paper/main.pdf)). Vacuum Einstein equations with negative cosmological constant, reflecting boundary, biaxial Bianchi IX symmetry: for every σ > 8 and every ν between 0 and 1 there are smooth data of size at most ν in a Sobolev norm with about σ + 1 derivatives whose solution reaches the size 1/ν in the same norm, while the metric stays close to anti-de Sitter space and weaker norms stay small; the same for derivatives of the Weyl tensor. Small waves follow the resonant system of Hunik-Kostyra and Rostworowski up to an error ε² for times of order ε⁻². Computer-assisted: facts about one stationary wave are certified in interval arithmetic. Trapped surfaces are not shown, so the instability conjecture in that sense is not proved; stability with a loss of derivatives is not excluded. Version 1.0, December 2026.
 - [When does one multipole decide the stability of a black hole?](https://github.com/arhancanli/quantavane-one-multipole-decides) ([PDF](https://github.com/arhancanli/quantavane-one-multipole-decides/blob/HEAD/paper/main.pdf)). For neutral static Lovelock black holes between two horizons the number of growing scalar modes does not increase with l exactly when 1/T is convex. With charge this fails: in D = 7, with negative Gauss-Bonnet coupling and negative Λ, no mode with l = 2 grows and one with l = 9 does, for Q² from 0.96 to 1 times the extremal value. *The charged examples are computer-assisted.* Version 1.0, December 2026.
 - [Scalar-type mode stability of static vacuum black holes with a cosmological constant in every dimension](https://github.com/arhancanli/quantavane-black-hole-stability) ([PDF](https://github.com/arhancanli/quantavane-black-hole-stability/blob/HEAD/paper/main.pdf)). Together with older results: a static vacuum black hole with cosmological constant Λ and a round, flat or hyperbolic horizon has no growing gravitational mode in any dimension D ≥ 4, if the metric at infinity is kept fixed. For Λ > 0 this is for round horizons only. Version 1.3, December 2026.
 - [Charged static black holes with a cosmological constant: exactly one critical charge in every dimension D ≥ 7](https://github.com/arhancanli/quantavane-charged-black-hole-stability) ([PDF](https://github.com/arhancanli/quantavane-charged-black-hole-stability/blob/HEAD/paper/main.pdf)). For Λ > 0, every D ≥ 7 and every ratio of the radii of the event and the cosmological horizon there is exactly one critical charge: a growing mode of scalar type exists if and only if the charge is larger. The instability was discovered numerically by Konoplya and Zhidenko in 2009. Version 3.4, December 2026.
