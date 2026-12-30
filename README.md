@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 110 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 112 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -38,7 +38,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
 | [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 9 |
-| [Holographic entropy](#holographic-entropy) | 13 |
+| [Holographic entropy](#holographic-entropy) | 14 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
 | [String theory vacua](#string-theory-vacua) | 6 |
@@ -46,9 +46,9 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Vacuum energy](#vacuum-energy) | 3 |
 | [Loop quantum gravity](#loop-quantum-gravity) | 11 |
 | [Causal sets](#causal-sets) | 12 |
-| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 4 |
+| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 5 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **110** |
+| **Total** | **112** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
@@ -115,6 +115,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Holographic entropy
 
+- [A curved bound for holographic entropies: static states and thin lenses near one light plane](https://github.com/arhancanli/quantavane-entropy-cone-curved-boundary) ([PDF](https://github.com/arhancanli/quantavane-entropy-cone-curved-boundary/blob/HEAD/paper/main.pdf)). Five conditional mutual informations, for all static holographic states together with thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4: the closed convex cone of their values is exactly the set with x_E ≤ (√x₁ + √x₂ + √x₃)² + y. Its boundary is curved, so it is not polyhedral. Not a statement about all time-dependent states; for these the question is open. Version 1.0, December 2026.
 - [When can a Bell pair be removed? Constraints on non-superbalanced holographic entropy inequalities](https://github.com/arhancanli/quantavane-quantum-gravity) ([PDF](https://github.com/arhancanli/quantavane-quantum-gravity/blob/HEAD/paper/main.pdf)). Is every facet of the six-party holographic entropy cone, other than subadditivity, superbalanced? This stays open. The paper proves restrictions that an exception has to meet, for example three pairwise incomparable negative regions that separate the two parties. *Proved in Lean 4 (main theorems).* Version 1.4, December 2026.
 - [Facets shared by the holographic entropy cone and the multi-entropy cone](https://github.com/arhancanli/quantavane-multi-entropy-facets) ([PDF](https://github.com/arhancanli/quantavane-multi-entropy-facets/blob/HEAD/paper/main.pdf)). Ju and Zhao conjectured that no facet of the holographic entropy cone stays a facet when multi-entropies are added. This is true for three to five regions, purifier included, and false for every larger number. X.-X. Ju told us that this result had been known to them since October 2026 (unpublished). *Disproves a conjecture; proved in Lean 4 (main results).* Version 1.4, December 2026.
 - [Holographic entropies of regions near a null plane violate a static entropy inequality](https://github.com/arhancanli/quantavane-hrt-entropy-cone-violation) ([PDF](https://github.com/arhancanli/quantavane-hrt-entropy-cone-violation/blob/HEAD/paper/main.pdf)). In pure AdS₄, without matter, there are five boundary regions near a null plane whose entropies, areas of extremal surfaces, violate an inequality that holds in every static holographic state. It is not a law of quantum mechanics. *Partly computer-assisted; partly proved in Lean 4; numerical part.* Version 1.3, December 2026.
@@ -199,6 +200,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Sums over spacetimes and solvable models
 
+- [When does a homogeneous quantum universe have exactly one evolution?](https://github.com/arhancanli/quantavane-unique-quantum-cosmology) ([PDF](https://github.com/arhancanli/quantavane-unique-quantum-cosmology/blob/HEAD/paper/main.pdf)). In Wheeler-DeWitt theory, a criterion for exactly one self-adjoint extension of the constraint operator of homogeneous universes. With a free scalar field as clock and Λ = 0, exactly one for Bianchi types I, II, VI₀ and VII₀ and infinitely many for VIII; for Λ > 0 infinitely many for all six types. Type IX with Λ = 0 is open. Version 1.0, December 2026.
 - [The mean volume in simplicial quantum gravity on an unrecognisable four-manifold is not a computable number](https://github.com/arhancanli/quantavane-computability-of-gravity-sums) ([PDF](https://github.com/arhancanli/quantavane-computability-of-gravity-sums/blob/HEAD/paper/main.pdf)). In a regulated sum over the triangulations of one closed four-manifold, the mean volume is a computable number if and only if an algorithm can recognise the manifold. For the sum over all closed four-manifolds it is computable. No continuum limit is treated. *Only abstract lemmas in Lean 4.* Version 1.2, December 2026.
 - [Mirror melons lead in the complete tensor interaction for every odd rank and every edge colouring](https://github.com/arhancanli/quantavane-complete-tensor-melons) ([PDF](https://github.com/arhancanli/quantavane-complete-tensor-melons/blob/HEAD/paper/main.pdf)). In the complete tensor interaction of any odd rank R ≥ 3 and any proper edge colouring by R colours, a connected vacuum graph with v bubbles has at most R + vR(R−1)/4 faces, with equality exactly for the mirror melons. *Proved in Lean 4.* Version 2.0, December 2026.
 - [Cubic supercharges from Lie algebras and the number of BPS ground states of the N = 2 SYK model: another proof of the leading order](https://github.com/arhancanli/quantavane-syk-bps-count) ([PDF](https://github.com/arhancanli/quantavane-syk-bps-count/blob/HEAD/paper/main.pdf)). The entropy of the zero-energy states of the N = 2 supersymmetric SYK model with generic cubic couplings is (1/2) log 3 per fermion, contained in stronger theorems of M. Hoshino; and exact counts for supercharges built from Lie algebras. Version 2.1, December 2026.
