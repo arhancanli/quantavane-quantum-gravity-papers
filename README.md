@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 130 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 131 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -37,7 +37,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
-| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 17 |
+| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 18 |
 | [Holographic entropy](#holographic-entropy) | 15 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
@@ -108,6 +108,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Quantum energy inequalities and singularities
 
+- [Slow evaporation of a black hole in asymptotically flat space: approximate solutions of the semiclassical Einstein equation up to null infinity](https://github.com/arhancanli/quantavane-slow-evaporation-flat) ([PDF](https://github.com/arhancanli/quantavane-slow-evaporation-flat/blob/HEAD/paper/main.pdf)). One free massless scalar field, spherical symmetry, no cosmological constant, M large: on a metric whose mass μ falls from M to a fixed fraction of M by dμ/du = −λ/μ², with Hawking's number λ, the semiclassical Einstein equation holds in all components up to K(1 + ln M)M⁻⁶(M/r)² and, for r ≥ 20M, a static remainder C₀M⁻⁴(M/r)⁴ without energy flux; the source has size M⁻⁴(M/r)². A condition on the state at infinity is needed. An approximate solution with a proved error bound, not an exact one; the scheme is Massar's and the metric essentially that of Abdolrahimi, Page and Tzounis. Version 1.0, December 2026.
 - [A lower bound for the crossing time of static wormholes supported by quantum matter](https://github.com/arhancanli/quantavane-wormhole-crossing-time) ([PDF](https://github.com/arhancanli/quantavane-wormhole-crossing-time/blob/HEAD/paper/main.pdf)). For semiclassical solutions with a static throat of radius r₀ that varies on the scale of r₀, magnetic flux q, one massless charged Dirac field in any Hadamard state and classical matter of non-negative null energy: light needs at least c r₀³/((1 + |q| + log) ℓ_P²). The power is that of the approximate solution of Maldacena, Milekhin and Popov and is implicit in work of Fewster and Roman. Static wormholes only; existence is assumed. Version 1.0, December 2026.
 - [An adiabatic theorem for a quantum field on a slowly evaporating black hole in de Sitter space](https://github.com/arhancanli/quantavane-slow-evaporation) ([PDF](https://github.com/arhancanli/quantavane-slow-evaporation/blob/HEAD/paper/main.pdf)). For one free massless scalar field in spherical symmetry and ΛM² = c < 1/9 fixed, M large: on Schwarzschild–de Sitter metrics whose mass μ falls slowly from M to a fixed fraction of M, the semiclassical Einstein equation holds in all components up to K(1 + ln μ)/μ⁶, while its source has size 1/μ⁴; no other rate works for metrics of this form. An approximate solution with a proved error bound, not an exact one; the constants are not computed. Version 1.0, December 2026.
 - [Every state that is regular at the horizon of a fixed Kerr black hole radiates at least at Unruh's rate if little falls in](https://github.com/arhancanli/quantavane-kerr-radiation-lower-bound) ([PDF](https://github.com/arhancanli/quantavane-kerr-radiation-lower-bound/blob/HEAD/paper/main.pdf)). For a free massless scalar field on the fixed metric of a Kerr black hole with |a| < M, in every state of Hadamard type, also across the future horizon: after a logarithmic delay the energy that leaves through a large sphere is on average at least 1 − d times that of Unruh's state, up to a multiple of the infall. The metric is held fixed, so nothing is said about the mass of the hole. Version 1.0, December 2026.
