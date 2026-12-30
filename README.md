@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 127 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 128 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -32,7 +32,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 
 | Topic | Papers |
 |---|---|
-| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 10 |
+| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 11 |
 | [Black holes in higher dimensions](#black-holes-in-higher-dimensions) | 9 |
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
@@ -54,6 +54,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Cosmic censorship and inner horizons
 
+- [Extensions across the inner horizon of nearly extremal Reissner–Nordström–de Sitter black holes without symmetry assumptions](https://github.com/arhancanli/quantavane-inner-horizon-no-symmetry) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-no-symmetry/blob/HEAD/paper/main.pdf)). Einstein–Maxwell equations, Λ > 0, every 0 < ΛM² < 2/9, charge close enough to extremal: an open set of smooth data, without symmetry assumptions, whose developments extend across a piece of the inner horizon as weak solutions with C¹ metric. The plan of the proof and a theorem of this kind for ΛM² near 2/9 are due to I. D'Ambrosio. Uses theorems of Hintz, Hintz–Vasy and Dyatlov and our own preprint on the modes, which is not peer reviewed. Version 1.0, December 2026.
 - [Smooth spherically symmetric perturbations of near-extremal Reissner-Nordström-de Sitter black holes: exterior stability and weak extensions across the inner horizon](https://github.com/arhancanli/quantavane-inner-horizon-weak-extensions) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-weak-extensions/blob/HEAD/paper/main.pdf)). For the Einstein–Maxwell equations with a neutral massless scalar field and positive cosmological constant, in spherical symmetry, near black holes with almost maximal charge: all smooth data close to the static ones have developments that extend across the inner horizon as weak solutions, with continuous metric and square integrable Christoffel symbols, in infinitely many ways. The interior part is known in substance from other authors; the decay outside is proved here. Classical fields only. Version 1.0, December 2026.
 - [The quantum energy flux at the inner horizon of Kerr black holes on the rotation axis](https://github.com/arhancanli/quantavane-kerr-inner-horizon) ([PDF](https://github.com/arhancanli/quantavane-kerr-inner-horizon/blob/HEAD/paper/main.pdf)). For a free massless scalar field on Kerr black holes, on the rotation axis: a short form of the known sum over modes for the energy flux at the inner horizon; it is negative near both ends of the spin range and vanishes for at most finitely many spins. The step to the stress tensor in the Unruh state uses preprints of other authors. No back-reaction. *Partly computer-assisted.* Version 1.0, December 2026.
 - [Inner horizons of nearly extremal Reissner-Nordström-de Sitter black holes: classically regular, quantum mechanically singular](https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum/blob/HEAD/paper/main.pdf)). Close to extremal charge, for one free scalar field with mass: classical solutions are continuously differentiable up to the inner horizon, and the renormalised stress tensor diverges there like 1/V², with a strength given by the net power that the hole absorbs. The background is fixed; back-reaction is not computed. Version 1.0, December 2026.
