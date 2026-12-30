@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 136 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 137 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -32,7 +32,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 
 | Topic | Papers |
 |---|---|
-| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 11 |
+| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 12 |
 | [Black holes in higher dimensions](#black-holes-in-higher-dimensions) | 10 |
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
@@ -54,6 +54,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Cosmic censorship and inner horizons
 
+- [The quantum energy flux at the inner horizon of a charged black hole that settles down, and its back-reaction](https://github.com/arhancanli/quantavane-inner-horizon-back-reaction) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-back-reaction/blob/HEAD/paper/main.pdf)). A free massive scalar field on spherically symmetric space-times that settle down to a static charged black hole with positive cosmological constant at a rate integrable in time: in every Hadamard state the stress grows like C/V² at the inner horizon V = 0, with the coefficient of the Unruh state on the final hole. If solutions of the semiclassical Einstein equation exist and C is not zero, the metric cannot stay in the stated smoothness class up to the inner horizon; for a sample hole this concerns about the last half Planck time before the crossing. Rotation, zero cosmological constant, and what replaces the inner horizon are not treated. Version 1.0, December 2026.
 - [Extensions across the inner horizon of nearly extremal Reissner–Nordström–de Sitter black holes without symmetry assumptions](https://github.com/arhancanli/quantavane-inner-horizon-no-symmetry) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-no-symmetry/blob/HEAD/paper/main.pdf)). Einstein–Maxwell equations, Λ > 0, every 0 < ΛM² < 2/9, charge close enough to extremal: an open set of smooth data, without symmetry assumptions, whose developments extend across a piece of the inner horizon as weak solutions with C¹ metric. The plan of the proof and a theorem of this kind for ΛM² near 2/9 are due to I. D'Ambrosio. Uses theorems of Hintz, Hintz–Vasy and Dyatlov and our own preprint on the modes, which is not peer reviewed. Version 1.0, December 2026.
 - [Smooth spherically symmetric perturbations of near-extremal Reissner-Nordström-de Sitter black holes: exterior stability and weak extensions across the inner horizon](https://github.com/arhancanli/quantavane-inner-horizon-weak-extensions) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-weak-extensions/blob/HEAD/paper/main.pdf)). For the Einstein–Maxwell equations with a neutral massless scalar field and positive cosmological constant, in spherical symmetry, near black holes with almost maximal charge: all smooth data close to the static ones have developments that extend across the inner horizon as weak solutions, with continuous metric and square integrable Christoffel symbols, in infinitely many ways. The interior part is known in substance from other authors; the decay outside is proved here. Classical fields only. Version 1.0, December 2026.
 - [The quantum energy flux at the inner horizon of Kerr black holes on the rotation axis](https://github.com/arhancanli/quantavane-kerr-inner-horizon) ([PDF](https://github.com/arhancanli/quantavane-kerr-inner-horizon/blob/HEAD/paper/main.pdf)). For a free massless scalar field on Kerr black holes, on the rotation axis: a short form of the known sum over modes for the energy flux at the inner horizon; it is negative near both ends of the spin range and vanishes for at most finitely many spins. The step to the stress tensor in the Unruh state uses preprints of other authors. No back-reaction. *Partly computer-assisted.* Version 1.0, December 2026.
