@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 124 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 125 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -37,7 +37,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
-| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 14 |
+| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 15 |
 | [Holographic entropy](#holographic-entropy) | 15 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
@@ -107,6 +107,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Quantum energy inequalities and singularities
 
+- [Every state that is regular at the horizon of a fixed Kerr black hole radiates at least at Unruh's rate if little falls in](https://github.com/arhancanli/quantavane-kerr-radiation-lower-bound) ([PDF](https://github.com/arhancanli/quantavane-kerr-radiation-lower-bound/blob/HEAD/paper/main.pdf)). For a free massless scalar field on the fixed metric of a Kerr black hole with |a| < M, in every state of Hadamard type, also across the future horizon: after a logarithmic delay the energy that leaves through a large sphere is on average at least 1 − d times that of Unruh's state, up to a multiple of the infall. The metric is held fixed, so nothing is said about the mass of the hole. Version 1.0, December 2026.
 - [Positive mass of static bodies in semiclassical gravity](https://github.com/arhancanli/quantavane-positive-mass-static-bodies) ([PDF](https://github.com/arhancanli/quantavane-positive-mass-static-bodies/blob/HEAD/paper/main.pdf)). For static, asymptotically flat solutions of the semiclassical Einstein equation without horizon, with free minimally coupled scalar fields and classical matter that obeys the dominant energy condition: the mass is positive, and zero only for flat space, if the metric has no structure below a multiple of the Planck length. Spherical bodies with strong gravity, and weak fields of any shape. The constant is not computed; examples are given, in general existence is assumed. Version 1.0, December 2026.
 - [Vacuum stress of a massless scalar field in weak gravitational waves](https://github.com/arhancanli/quantavane-gravitational-wave-vacuum-stress) ([PDF](https://github.com/arhancanli/quantavane-gravitational-wave-vacuum-stress/blob/HEAD/paper/main.pdf)). The renormalised stress tensor of a free massless scalar field in the vacuum of weak gravitational waves, to second order, evaluated in closed form; it is in principle contained in known effective actions. Its integral along light rays of the background takes both signs, so a condition proposed by Flanagan and Wald does not hold for these rays; achronal rays are a separate question. Perturbative. Version 1.0, December 2026.
 - [Almost static black holes in semiclassical gravity lose mass by light at least at Hawking's rate if little falls in](https://github.com/arhancanli/quantavane-black-holes-lose-mass-by-light) ([PDF](https://github.com/arhancanli/quantavane-black-holes-lose-mass-by-light/blob/HEAD/paper/main.pdf)). For the free electromagnetic field, alone or with free massless scalar fields, in every Hadamard state: if a spherically symmetric solution of the semiclassical Einstein equation stays close to a Schwarzschild metric, then after a delay the mass inside a large sphere falls on average at least at 1 − d times Hawking's rate for photons, up to 8/d times the energy that falls in. Solutions with light alone are constructed for windows of each fixed length, in units of M, and large M, with a state that is fitted to the metric. Version 1.0, December 2026.
