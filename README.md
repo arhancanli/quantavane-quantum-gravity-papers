@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 139 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 140 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -37,7 +37,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
-| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 23 |
+| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 24 |
 | [Holographic entropy](#holographic-entropy) | 15 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
@@ -48,7 +48,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 10 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **139** |
+| **Total** | **140** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
@@ -110,6 +110,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Quantum energy inequalities and singularities
 
+- [Slow evaporation of a slowly rotating black hole: approximate solutions of the semiclassical Einstein equation along Kerr metrics with changing mass and angular momentum](https://github.com/arhancanli/quantavane-slow-evaporation-rotating) ([PDF](https://github.com/arhancanli/quantavane-slow-evaporation-rotating/blob/HEAD/paper/main.pdf)). One free massless scalar field, no cosmological constant, large mass and slow rotation: a metric that far from the hole is a Kerr metric with slowly changing mass and angular momentum, from a little inside the hole to null infinity, with a proved bound for the error in all components of the equation, while the hole loses a fixed part of its mass. Part of the error is of second order in the rotation and does not vanish for large masses. Both rates are forced. The angular momentum falls more slowly than the square of the mass, so that J/M² grows; this was known numerically (Taylor, Chambers, Hiscock) and is proved here with interval arithmetic. Version 1.0, December 2026.
 - [Positive mass of systems of any size in semiclassical gravity, and negative mass at the Planck scale](https://github.com/arhancanli/quantavane-positive-mass-any-size) ([PDF](https://github.com/arhancanli/quantavane-positive-mass-any-size/blob/HEAD/paper/main.pdf)). Solutions of the semiclassical Einstein equation with n free massless scalar fields and classical matter obeying the dominant energy condition, in one good chart in which the metric varies only above a length L: M ≥ 0, with M = 0 only for flat space without quanta, if ripples do not dominate, one integral of the gradient is bounded and L ≥ C(nΘ)^½ ℓ_P; the size of the system does not enter. If the coefficient of the squared scalar curvature is large, with the sign for which growing waves are known, there are solutions of the same class with M < 0 and L of this order; no system that obeys the energy condition on one slice can become such a solution. Also E ≥ (1 − δ)|P|. Constants are not computed, existence is assumed in the positive results. Version 1.0, December 2026.
 - [Slow loss of mass of a black hole by light: approximate solutions of the semiclassical Einstein equation with the free electromagnetic field](https://github.com/arhancanli/quantavane-slow-evaporation-by-light) ([PDF](https://github.com/arhancanli/quantavane-slow-evaporation-by-light/blob/HEAD/paper/main.pdf)). Light as the only quantum field, spherical symmetry, no cosmological constant, M large: on a metric whose Bondi mass μ falls from M to a fixed fraction of M by dμ/du = −λ₁/μ², with Page's luminosity λ₁ for light, the semiclassical Einstein equation holds after a transient in all components up to K(1 + ln M)M⁻⁶(M/r)² and, for r ≥ 20M, a static remainder C₀M⁻⁴(M/r)⁴ without energy flux; the source has size M⁻⁴(M/r)². Also for light with massless scalar fields, and after the prescribed collapse of a model star. Gravitational waves are not included, although their effect has the same order. An approximate solution with a proved error bound, not an exact one. Version 1.0, December 2026.
 - [Energy and momentum of isolated systems in semiclassical gravity](https://github.com/arhancanli/quantavane-energy-momentum-semiclassical-gravity) ([PDF](https://github.com/arhancanli/quantavane-energy-momentum-semiclassical-gravity/blob/HEAD/paper/main.pdf)). Semiclassical gravity with free massless scalar fields in any Hadamard states and classical matter obeying the dominant energy condition; one good chart in which the metric varies above a scale L is assumed, strong gravity is allowed: E ≥ |P| − C n Θ ħ/L for a system of size L above a multiple of the Planck length, with an error that does not depend on the states; E ≥ |P|, with equality only for flat space, under a condition on the gradient of one Witten spinor (a condition of the form of Hafemann, Kontou and Procter). Constants are not computed; E ≥ |P| without the condition is open. Version 1.0, December 2026.
