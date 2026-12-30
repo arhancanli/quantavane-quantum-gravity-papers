@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 142 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 143 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -37,7 +37,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
-| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 24 |
+| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 25 |
 | [Holographic entropy](#holographic-entropy) | 15 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
@@ -48,7 +48,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 11 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **142** |
+| **Total** | **143** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
@@ -111,6 +111,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Quantum energy inequalities and singularities
 
+- [The renormalised source of gravitons on the Schwarzschild metric and the loss of mass at second order](https://github.com/arhancanli/quantavane-graviton-source-schwarzschild) ([PDF](https://github.com/arhancanli/quantavane-graviton-source-schwarzschild/blob/HEAD/paper/main.pdf)). Second order perturbation theory of gravity around a Schwarzschild black hole of mass M: the renormalised source built from free gravitons and ghosts in a static state of Unruh's type exists, is conserved and is smooth across the future horizon; its flux is half the classical flux of the state minus its mirror image in time and does not depend on the renormalisation or, outside the hole, on the linear covariant gauge. The spherical mean of the second order equation makes the mass fall at the rate computed by Page (3.8·10⁻⁶/M² in Planck units). Only for times in which the mass has hardly changed; no collapse; not a full theory of quantum gravity. Version 1.0, December 2026.
 - [Slow evaporation of a slowly rotating black hole: approximate solutions of the semiclassical Einstein equation along Kerr metrics with changing mass and angular momentum](https://github.com/arhancanli/quantavane-slow-evaporation-rotating) ([PDF](https://github.com/arhancanli/quantavane-slow-evaporation-rotating/blob/HEAD/paper/main.pdf)). One free massless scalar field, no cosmological constant, large mass and slow rotation: a metric that far from the hole is a Kerr metric with slowly changing mass and angular momentum, from a little inside the hole to null infinity, with a proved bound for the error in all components of the equation, while the hole loses a fixed part of its mass. Part of the error is of second order in the rotation and does not vanish for large masses. Both rates are forced. The angular momentum falls more slowly than the square of the mass, so that J/M² grows; this was known numerically (Taylor, Chambers, Hiscock) and is proved here with interval arithmetic. Version 1.0, December 2026.
 - [Positive mass of systems of any size in semiclassical gravity, and negative mass at the Planck scale](https://github.com/arhancanli/quantavane-positive-mass-any-size) ([PDF](https://github.com/arhancanli/quantavane-positive-mass-any-size/blob/HEAD/paper/main.pdf)). Solutions of the semiclassical Einstein equation with free scalar fields of any mass, free Dirac fields and free Maxwell fields in any mixture (version 1.0: massless scalar fields only) and classical matter obeying the dominant energy condition, in one good chart in which the metric varies only above a length L: M ≥ 0, with M = 0 only for flat space without quanta, if ripples do not dominate, one integral of the gradient is bounded and L ≥ C(nΘ)^½ ℓ_P, where heavy fields hardly count in n; the size of the system does not enter. If the coefficient of the squared scalar curvature is large, with the sign for which growing waves are known, there are solutions of the same class with M < 0 and L of this order; no system that obeys the energy condition on one slice can become such a solution. Also E ≥ (1 − δ)|P|. Constants are not computed, existence is assumed in the positive results. Version 2.0, December 2026.
 - [Slow loss of mass of a black hole by light: approximate solutions of the semiclassical Einstein equation with the free electromagnetic field](https://github.com/arhancanli/quantavane-slow-evaporation-by-light) ([PDF](https://github.com/arhancanli/quantavane-slow-evaporation-by-light/blob/HEAD/paper/main.pdf)). Light as the only quantum field, spherical symmetry, no cosmological constant, M large: on a metric whose Bondi mass μ falls from M to a fixed fraction of M by dμ/du = −λ₁/μ², with Page's luminosity λ₁ for light, the semiclassical Einstein equation holds after a transient in all components up to K(1 + ln M)M⁻⁶(M/r)² and, for r ≥ 20M, a static remainder C₀M⁻⁴(M/r)⁴ without energy flux; the source has size M⁻⁴(M/r)². Also for light with massless scalar fields, and after the prescribed collapse of a model star. Gravitational waves are not included, although their effect has the same order. An approximate solution with a proved error bound, not an exact one. Version 1.0, December 2026.
