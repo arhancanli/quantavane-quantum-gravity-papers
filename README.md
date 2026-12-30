@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 109 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 110 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -44,11 +44,11 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [String theory vacua](#string-theory-vacua) | 6 |
 | [String theory: corrections to supergravity](#string-theory-corrections-to-supergravity) | 3 |
 | [Vacuum energy](#vacuum-energy) | 3 |
-| [Loop quantum gravity](#loop-quantum-gravity) | 10 |
+| [Loop quantum gravity](#loop-quantum-gravity) | 11 |
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 4 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **109** |
+| **Total** | **110** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
@@ -170,6 +170,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Loop quantum gravity
 
+- [Cutting off the Lorentzian constraint of loop quantum gravity by the lapse: no unitary limit at vertices of valence three](https://github.com/arhancanli/quantavane-lapse-cutoff-no-unitary-limit) ([PDF](https://github.com/arhancanli/quantavane-lapse-cutoff-no-unitary-limit/blob/HEAD/paper/main.pdf)). Regulating the symmetric Hamiltonian constraint of 1996 by a lapse that falls off fast enough beyond a spin R gives exactly one unitary group for each R; for R → ∞ the resolvents converge strongly along no sequence, on graphs whose vertices have at most three edges. Other cut-offs can have a limit, which depends on the cut-off. *Uses computer-assisted steps of an earlier preprint.* Version 1.0, December 2026.
 - [The symmetric Euclidean Hamiltonian constraint of loop quantum gravity is essentially self-adjoint](https://github.com/arhancanli/quantavane-euclidean-constraint-self-adjoint) ([PDF](https://github.com/arhancanli/quantavane-euclidean-constraint-self-adjoint/blob/HEAD/paper/main.pdf)). Thiemann's symmetric Euclidean Hamiltonian constraint of 1996, with one fixed arc for each pair of edges at a vertex, is essentially self-adjoint for every real lapse function, as Thiemann conjectured. *One statement on the Lorentzian part is computer-assisted; the criterion for self-adjointness is proved in Lean 4.* Version 2.3, December 2026.
 - [Self-adjoint extensions of the Lorentzian Hamiltonian constraint of loop quantum gravity, and its size at vertices of valence three](https://github.com/arhancanli/quantavane-lorentzian-constraint-extensions) ([PDF](https://github.com/arhancanli/quantavane-lorentzian-constraint-extensions/blob/HEAD/paper/main.pdf)). The symmetric constraint with its Lorentzian part has self-adjoint extensions. They can be chosen for all lapse functions at once, with commuting unitary groups. They are not unique, see the next two papers. Version 3.3, December 2026.
 - [The symmetric Hamiltonian constraint of loop quantum gravity is not essentially self-adjoint: vertices of valence three](https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness) ([PDF](https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness/blob/HEAD/paper/main.pdf)). On a graph with gauge invariant states and a vertex of valence three with linearly independent tangents, where the lapse is not zero, the symmetric constraint of T. Thiemann (1996) is not essentially self-adjoint: both deficiency indices are infinite. *Partly computer-assisted; partly proved in Lean 4.* Version 2.2, December 2026.
