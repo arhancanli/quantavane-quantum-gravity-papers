@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 138 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 139 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -46,7 +46,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Vacuum energy](#vacuum-energy) | 3 |
 | [Loop quantum gravity](#loop-quantum-gravity) | 11 |
 | [Causal sets](#causal-sets) | 12 |
-| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 9 |
+| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 10 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
 | **Total** | **116** |
 
@@ -222,6 +222,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Sums over spacetimes and solvable models
 
+- [Classical and quantum completeness of homogeneous universes with exponential potentials](https://github.com/arhancanli/quantavane-cosmological-completeness) ([PDF](https://github.com/arhancanli/quantavane-cosmological-completeness/blob/HEAD/paper/main.pdf)). Homogeneous models with a massless scalar field as clock and a potential that is a finite sum of exponentials: for positive coefficients there is one self-adjoint extension if and only if almost every classical orbit exists for all clock times. For real coefficients this can fail in both directions: an example with six exponentials with one extension although an open set of classical universes reaches infinite volume in finite clock time (for a small Planck constant the indices are infinite), and an example with infinite indices although almost every classical universe is complete. Degenerate shapes and one shape variable are treated; three families stay open. Version 1.0, December 2026.
 - [Static shapes decide when a homogeneous quantum universe has one evolution](https://github.com/arhancanli/quantavane-when-is-quantum-cosmology-unique) ([PDF](https://github.com/arhancanli/quantavane-when-is-quantum-cosmology-unique/blob/HEAD/paper/main.pdf)). Homogeneous models with finitely many variables and a massless scalar field as clock. No static shape of space at a nonnegative level of the shape potential, uniformly: one self-adjoint extension. A stable one at a positive level: infinitely many. Unstable ones do no harm: under uniform bounds there is one extension if and only if almost every classical universe exists for all clock times; for sums of exponentials with a common scaling direction this is a conjecture (version 1.0 stated it for all sums, which is false; a counterexample is given). Products of spheres, hyperbolic spaces and tori are decided in every dimension. Version 1.1, December 2026.
 - [One quantum evolution for inhomogeneous universes: Gowdy models, gravitational waves, and where it fails](https://github.com/arhancanli/quantavane-inhomogeneous-quantum-evolution) ([PDF](https://github.com/arhancanli/quantavane-inhomogeneous-quantum-evolution/blob/HEAD/paper/main.pdf)). The constraint operator of Gowdy universes in area gauge is essentially self-adjoint for every finite cut-off, and for the polarised model with scalar fields also with all modes. The same holds on the three-sphere with finitely many weak gravitational waves. It fails on the flat torus with weak waves along two axes and in a reduced model with twist. For both polarisations without a cut-off nothing is proved. Version 1.0, December 2026.
 - [Which quantum cosmological billiards have exactly one evolution?](https://github.com/arhancanli/quantavane-quantum-billiards-evolution) ([PDF](https://github.com/arhancanli/quantavane-quantum-billiards-evolution/blob/HEAD/paper/main.pdf)). For homogeneous universes whose quantum constraint is a wave operator with exponential walls of both signs: a sufficient condition for exactly one self-adjoint extension, and a condition for infinite deficiency indices. Applications to products of round spheres, hyperbolic spaces and tori in 4 to 11 spacetime dimensions and to homogeneous models of eleven-dimensional supergravity. The full system of walls of supergravity stays open. Version 1.0, December 2026.
