@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 116 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 117 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -37,7 +37,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
-| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 10 |
+| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 11 |
 | [Holographic entropy](#holographic-entropy) | 15 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
@@ -105,6 +105,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Quantum energy inequalities and singularities
 
+- [Almost static black holes in semiclassical gravity lose mass at least at Hawking's rate if little falls in](https://github.com/arhancanli/quantavane-black-holes-lose-mass) ([PDF](https://github.com/arhancanli/quantavane-black-holes-lose-mass/blob/HEAD/paper/main.pdf)). For one free massless scalar field in every Hadamard state: if a spherically symmetric solution of the semiclassical Einstein equation stays close to a Schwarzschild metric, then after a delay of order M(1 + ln(1 + εM²)) the mass inside a large sphere falls at least at 1 − d times Hawking's rate, up to 8/d times the energy that falls in. That such solutions exist for so long is assumed. Version 1.0, December 2026.
 - [Asymptotically flat static black holes with non-zero surface gravity do not solve the semiclassical Einstein equation](https://github.com/arhancanli/quantavane-no-static-warm-black-hole) ([PDF](https://github.com/arhancanli/quantavane-no-static-warm-black-hole/blob/HEAD/paper/main.pdf)). For free massless scalar fields, photons and massless Dirac fields in every stationary Hadamard state: a static, asymptotically flat black hole that solves the semiclassical Einstein equation at large distances has surface gravity zero. Spherical holes; for the minimally coupled scalar field static holes of any shape. Nothing is said about the process of evaporation. Version 1.0, December 2026.
 - [Proof of the quantum Penrose and reverse isoperimetric inequalities for charged rotating quantum BTZ black holes](https://github.com/arhancanli/quantavane-quantum-btz-inequalities) ([PDF](https://github.com/arhancanli/quantavane-quantum-btz-inequalities/blob/HEAD/paper/main.pdf)). For charged rotating quantum BTZ black holes: a proof of three inequalities that D. Bhattacharya, R. Hennigar, R. Mann and M. Zhang tested numerically, among them the quantum Penrose inequality, for every charge and every strength of back-reaction. One explicit family; nothing is proved for general states. Version 1.0, December 2026.
 - [Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity](https://github.com/arhancanli/quantavane-semiclassical-singularities) ([PDF](https://github.com/arhancanli/quantavane-semiclassical-singularities/blob/HEAD/paper/main.pdf)). For free massless minimally coupled scalar fields and for Maxwell fields, averaged along short timelike curves, the quantum energy inequality of flat space holds with almost the same constant, uniformly for all Hadamard states, in metrics that are close to flat on the sampling scale. It follows that a solution of the semiclassical Einstein equation with a closed trapped surface and a non-compact Cauchy surface is null geodesically incomplete, if its long null geodesics are regular on a stated length scale. We know no collapse solution that satisfies the hypotheses. Version 3.3.3, December 2026.
