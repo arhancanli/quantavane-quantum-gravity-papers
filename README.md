@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 113 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 116 papers, as of 30 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -32,13 +32,13 @@ The same list as a table: [`papers.csv`](papers.csv).
 
 | Topic | Papers |
 |---|---|
-| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 7 |
+| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 8 |
 | [Black holes in higher dimensions](#black-holes-in-higher-dimensions) | 9 |
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
-| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 9 |
-| [Holographic entropy](#holographic-entropy) | 14 |
+| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 10 |
+| [Holographic entropy](#holographic-entropy) | 15 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
 | [String theory vacua](#string-theory-vacua) | 6 |
@@ -48,12 +48,13 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 5 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **113** |
+| **Total** | **116** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
 ## Cosmic censorship and inner horizons
 
+- [Inner horizons of nearly extremal Reissner-Nordström-de Sitter black holes: classically regular, quantum mechanically singular](https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-classical-quantum/blob/HEAD/paper/main.pdf)). Close to extremal charge, for one free scalar field with mass: classical solutions are continuously differentiable up to the inner horizon, and the renormalised stress tensor diverges there like 1/V², with a strength given by the net power that the hole absorbs. The background is fixed; back-reaction is not computed. Version 1.0, December 2026.
 - [Slowly decaying gravitational and electromagnetic modes of near-extremal Reissner-Nordström-de Sitter black holes](https://github.com/arhancanli/quantavane-near-extremal-gravitational-modes) ([PDF](https://github.com/arhancanli/quantavane-near-extremal-gravitational-modes/blob/HEAD/paper/main.pdf)). Close to extremal charge the slowly decaying coupled gravitational and electromagnetic modes are exactly those predicted by Ó. Dias, H. Reall and J. Santos in 2018. With published theorems on the linearised equations it follows that small smooth perturbations are C² at the Cauchy horizon in a suitable gauge. Linear perturbations only; the range of charges is not explicit. Version 1.0, December 2026.
 - [The quantum stress tensor at the inner horizon of Kerr-de Sitter black holes](https://github.com/arhancanli/quantavane-kerr-de-sitter-inner-horizon) ([PDF](https://github.com/arhancanli/quantavane-kerr-de-sitter-inner-horizon/blob/HEAD/paper/main.pdf)). For a free scalar field on Kerr-de Sitter black holes: an exact identity and exponential decay for the terms of the mode sum of C. Klein, M. Soltani, M. Casals and S. Hollands for the stress tensor at the inner horizon, and positivity of the sum close to the limit in which the inner and the event horizon merge. Convergence at every angle and the link to the stress tensor use theorems of a preprint of P. Hintz. Version 1.0, December 2026.
 - [The slowly decaying quasinormal modes of near-extremal Reissner-Nordström-de Sitter black holes](https://github.com/arhancanli/quantavane-near-extremal-censorship) ([PDF](https://github.com/arhancanli/quantavane-near-extremal-censorship/blob/HEAD/paper/main.pdf)). For a neutral scalar field, close to extremal charge, every slowly decaying mode belongs to the family that P. Hintz determined in 2025; with that theorem this proves Conjecture 1.5 of arXiv:2504.01734. For the massless field and smooth initial data the solutions are then in H¹ at the Cauchy horizon, so this form of linear strong cosmic censorship fails there. The range of charges is not explicit. Version 1.0, December 2026.
@@ -104,6 +105,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Quantum energy inequalities and singularities
 
+- [Asymptotically flat static black holes with non-zero surface gravity do not solve the semiclassical Einstein equation](https://github.com/arhancanli/quantavane-no-static-warm-black-hole) ([PDF](https://github.com/arhancanli/quantavane-no-static-warm-black-hole/blob/HEAD/paper/main.pdf)). For free massless scalar fields, photons and massless Dirac fields in every stationary Hadamard state: a static, asymptotically flat black hole that solves the semiclassical Einstein equation at large distances has surface gravity zero. Spherical holes; for the minimally coupled scalar field static holes of any shape. Nothing is said about the process of evaporation. Version 1.0, December 2026.
 - [Proof of the quantum Penrose and reverse isoperimetric inequalities for charged rotating quantum BTZ black holes](https://github.com/arhancanli/quantavane-quantum-btz-inequalities) ([PDF](https://github.com/arhancanli/quantavane-quantum-btz-inequalities/blob/HEAD/paper/main.pdf)). For charged rotating quantum BTZ black holes: a proof of three inequalities that D. Bhattacharya, R. Hennigar, R. Mann and M. Zhang tested numerically, among them the quantum Penrose inequality, for every charge and every strength of back-reaction. One explicit family; nothing is proved for general states. Version 1.0, December 2026.
 - [Uniform quantum energy inequalities and incompleteness from trapped surfaces in semiclassical gravity](https://github.com/arhancanli/quantavane-semiclassical-singularities) ([PDF](https://github.com/arhancanli/quantavane-semiclassical-singularities/blob/HEAD/paper/main.pdf)). For free massless minimally coupled scalar fields and for Maxwell fields, averaged along short timelike curves, the quantum energy inequality of flat space holds with almost the same constant, uniformly for all Hadamard states, in metrics that are close to flat on the sampling scale. It follows that a solution of the semiclassical Einstein equation with a closed trapped surface and a non-compact Cauchy surface is null geodesically incomplete, if its long null geodesics are regular on a stated length scale. We know no collapse solution that satisfies the hypotheses. Version 3.3.3, December 2026.
 - [The regularity scale of the focusing step in semiclassical gravity](https://github.com/arhancanli/quantavane-focusing-scale) ([PDF](https://github.com/arhancanli/quantavane-focusing-scale/blob/HEAD/paper/main.pdf)). On which length scale must a semiclassical solution be regular so that light rays that begin to converge reach a focal point? With G N θ₀² small, N the number of fields and θ₀ the convergence at the start, write the scale as θ₀⁻¹(G N θ₀²)^α. The best exponent α lies between 1/5 and 1/4 in general; for scalar fields and radial light in a class of spherically symmetric solutions it is 1/4. Version 2.1, December 2026.
@@ -116,6 +118,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Holographic entropy
 
+- [Holographic entropies of regions with null corners violate a static entropy inequality at every scale](https://github.com/arhancanli/quantavane-null-corner-entropy) ([PDF](https://github.com/arhancanli/quantavane-null-corner-entropy/blob/HEAD/paper/main.pdf)). For regions whose edges form a corner that leans along two null directions, in the vacuum of AdS₄, a static five-party inequality fails for maximin entropies by at least 0.0287 per unit of ln r in units of 1/(4G), in the limit of fine teeth. The corner function is a mixture of simple terms with positive weights. *Partly computer-assisted.* Version 1.0, December 2026.
 - [A curved bound for holographic entropies: static states and thin lenses near one light plane](https://github.com/arhancanli/quantavane-entropy-cone-curved-boundary) ([PDF](https://github.com/arhancanli/quantavane-entropy-cone-curved-boundary/blob/HEAD/paper/main.pdf)). Five conditional mutual informations, for all static holographic states together with thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4: the closed convex cone of their values is exactly the set with x_E ≤ (√x₁ + √x₂ + √x₃)² + y. Its boundary is curved, so it is not polyhedral. Not a statement about all time-dependent states; for these the question is open. Version 1.1, December 2026.
 - [When can a Bell pair be removed? Constraints on non-superbalanced holographic entropy inequalities](https://github.com/arhancanli/quantavane-quantum-gravity) ([PDF](https://github.com/arhancanli/quantavane-quantum-gravity/blob/HEAD/paper/main.pdf)). Is every facet of the six-party holographic entropy cone, other than subadditivity, superbalanced? This stays open. The paper proves restrictions that an exception has to meet, for example three pairwise incomparable negative regions that separate the two parties. *Proved in Lean 4 (main theorems).* Version 1.4, December 2026.
 - [Facets shared by the holographic entropy cone and the multi-entropy cone](https://github.com/arhancanli/quantavane-multi-entropy-facets) ([PDF](https://github.com/arhancanli/quantavane-multi-entropy-facets/blob/HEAD/paper/main.pdf)). Ju and Zhao conjectured that no facet of the holographic entropy cone stays a facet when multi-entropies are added. This is true for three to five regions, purifier included, and false for every larger number. X.-X. Ju told us that this result had been known to them since October 2026 (unpublished). *Disproves a conjecture; proved in Lean 4 (main results).* Version 1.4, December 2026.
