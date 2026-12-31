@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 146 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 147 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -46,9 +46,9 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Vacuum energy](#vacuum-energy) | 3 |
 | [Loop quantum gravity](#loop-quantum-gravity) | 11 |
 | [Causal sets](#causal-sets) | 12 |
-| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 11 |
+| [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 12 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **146** |
+| **Total** | **147** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
@@ -228,6 +228,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Sums over spacetimes and solvable models
 
+- [Fast and slow clocks in anisotropic quantum cosmology: what holds for every boundary condition](https://github.com/arhancanli/quantavane-two-clocks) ([PDF](https://github.com/arhancanli/quantavane-two-clocks/blob/HEAD/paper/main.pdf)). The flat anisotropic universe (Bianchi type I) with a massless scalar field φ, a perfect fluid P = wρ, −1 ≤ w < 1, and Λ ≥ 0, for every self-adjoint extension and every state. With the clock φ (Λ > 0 or a fluid with positive energy) the probability of V ≤ ε tends to 1 at both ends, for every ε > 0. With the fluid clock T the largest probability of V ≤ ε over all times tends to 0 for ε → 0; at a finite T this is trivial, the content is that it holds uniformly in T. The boundary conditions are put in by hand. Parts also for other Bianchi types. The pattern was known for wave packets (Gielen and Menéndez-Pidal; Pawłowski and Ashtekar; Małkiewicz, Peter and Vitenti). Not a statement about whether our universe had a beginning. Version 1.0, December 2026.
 - [Quantum recollapse with probability one in homogeneous Wheeler–DeWitt cosmology with a scalar field as clock](https://github.com/arhancanli/quantavane-quantum-recollapse) ([PDF](https://github.com/arhancanli/quantavane-quantum-recollapse/blob/HEAD/paper/main.pdf)). Homogeneous models with a massless scalar field as clock whose Wheeler–DeWitt operator has one self-adjoint extension, under the strong energy condition (in particular Λ ≤ 0): for every state the probability to find the volume in a bounded range away from zero tends to 0 at both ends of the clock; the history “large in the far past and in the far future” has at most the probability ⟨exp(−4πp_φ/k)⟩. For the diagonal mixmaster universe, products with spheres, many spaces G/H and class A with Λ < 0 the probability that the volume is smaller than any ε tends to 1 at both ends. The tool is an exact commutator with coth(πp/k). Loop quantum cosmology, other clocks and Λ > 0 are not covered. Version 1.0, December 2026.
 - [Classical and quantum completeness of homogeneous universes with exponential potentials](https://github.com/arhancanli/quantavane-cosmological-completeness) ([PDF](https://github.com/arhancanli/quantavane-cosmological-completeness/blob/HEAD/paper/main.pdf)). Homogeneous models with a massless scalar field as clock and a potential that is a finite sum of exponentials: for positive coefficients there is one self-adjoint extension if and only if almost every classical orbit exists for all clock times. For real coefficients this can fail in both directions: an example with six exponentials with one extension although an open set of classical universes reaches infinite volume in finite clock time (for a small Planck constant the indices are infinite), and an example with infinite indices although almost every classical universe is complete. Degenerate shapes and one shape variable are treated; three families stay open. Version 1.0, December 2026.
 - [Static shapes decide when a homogeneous quantum universe has one evolution](https://github.com/arhancanli/quantavane-when-is-quantum-cosmology-unique) ([PDF](https://github.com/arhancanli/quantavane-when-is-quantum-cosmology-unique/blob/HEAD/paper/main.pdf)). Homogeneous models with finitely many variables and a massless scalar field as clock. No static shape of space at a nonnegative level of the shape potential, uniformly: one self-adjoint extension. A stable one at a positive level: infinitely many. Unstable ones do no harm: under uniform bounds there is one extension if and only if almost every classical universe exists for all clock times; for sums of exponentials with a common scaling direction this is a conjecture (version 1.0 stated it for all sums, which is false; a counterexample is given). Products of spheres, hyperbolic spaces and tori are decided in every dimension. Version 1.1, December 2026.
