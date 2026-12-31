@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 150 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 151 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -38,7 +38,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
 | [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 27 |
-| [Holographic entropy](#holographic-entropy) | 16 |
+| [Holographic entropy](#holographic-entropy) | 17 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
 | [String theory vacua](#string-theory-vacua) | 6 |
@@ -48,7 +48,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 13 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **150** |
+| **Total** | **151** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
@@ -143,6 +143,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Holographic entropy
 
+- [Pure gravity in six or more dimensions violates the curved bound for holographic entropies](https://github.com/arhancanli/quantavane-pure-gravity-entropy-cone) ([PDF](https://github.com/arhancanli/quantavane-pure-gravity-entropy-cone/blob/HEAD/paper/main.pdf)). Einstein's equation with negative cosmological constant and no matter, D ≥ 6: for every M there are a smooth solution with a flat conformal boundary R^{1,1} × T^{D−3} and five regions with x_E > M(x₁ + x₂ + x₃ + y). The extremal surfaces contain a small Euclidean Schwarzschild bubble, whose unstable mode (Gross, Perry and Yaffe 1982) makes the shear grow. The surfaces are proved to be the HRT surfaces. So for D ≥ 6 every linear inequality between these five numbers that holds for static states and for states of pure gravity with flat boundary follows from strong subadditivity. Open: the vacuum state in every D ≥ 4, and pure gravity in D = 4, 5. The solution contains a very small circle, extends without end in one direction and is constructed for a short time. Version 1.0, December 2026.
 - [With matter, strong subadditivity is the only linear law for five holographic conditional mutual informations](https://github.com/arhancanli/quantavane-matter-entropy-cone) ([PDF](https://github.com/arhancanli/quantavane-matter-entropy-cone/blob/HEAD/paper/main.pdf)). Einstein gravity with a negative cosmological constant and a scalar field in a double-well potential, D ≥ 4, with the null and the dominant energy condition: for every M there are a potential, a smooth solution close to AdS_D and five regions with x_E > M(x₁ + x₂ + x₃ + y). So with matter the curved bound for thin lenses is not a law for regions of finite size, and every linear inequality between these five numbers that holds for all static states and all such classical states follows from strong subadditivity. The surfaces are proved to be the HRT surfaces. The bound stays open for the vacuum and for pure gravity. Monogamy, which is about other combinations, holds. Nothing follows about whether the cone of all entropies is polyhedral. Version 1.1 replaces a wrong step in the proof that the solution exists near the boundary; the theorem and the corollary are unchanged. Version 1.1, December 2026.
 - [Holographic entropies of regions with null corners violate a static entropy inequality at every scale](https://github.com/arhancanli/quantavane-null-corner-entropy) ([PDF](https://github.com/arhancanli/quantavane-null-corner-entropy/blob/HEAD/paper/main.pdf)). For regions whose edges form a corner that leans along two null directions, in the vacuum of AdS₄, a static five-party inequality fails for maximin entropies by at least 0.0287 per unit of ln r in units of 1/(4G), in the limit of fine teeth. For all corners of this kind, with four parties on both rays, the leading entropies are computed, and their coefficients obey a weaker law with square roots whose constants cannot be improved. Other shapes are open. *Partly computer-assisted.* Version 1.1, December 2026.
 - [A curved bound for holographic entropies: static states and thin lenses near one light plane](https://github.com/arhancanli/quantavane-entropy-cone-curved-boundary) ([PDF](https://github.com/arhancanli/quantavane-entropy-cone-curved-boundary/blob/HEAD/paper/main.pdf)). Five conditional mutual informations, for all static holographic states together with thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4: the closed convex cone of their values is exactly the set with x_E ≤ (√x₁ + √x₂ + √x₃)² + y. Its boundary is curved, so it is not polyhedral. Where fine teeth reach equality in AdS_4, the next order decides for the bound (proved for common profiles and for different profiles that lie more than 32 half widths away from the middle part; open for near or interlaced profiles). Around other regions with a smooth, nondegenerate surface, in bulks without negative energy along light rays, thin lenses obey the bound up to an error of higher order. Not a statement about all time-dependent states: with matter the bound is false for regions of finite size (see the paper “With matter, strong subadditivity is the only linear law”), for the vacuum the question is open. Version 1.4, December 2026.
