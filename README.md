@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 151 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 152 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -37,7 +37,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
 | [Horizon areas and de Sitter space](#horizon-areas-and-de-sitter-space) | 7 |
-| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 27 |
+| [Quantum energy inequalities and singularities](#quantum-energy-inequalities-and-singularities) | 28 |
 | [Holographic entropy](#holographic-entropy) | 17 |
 | [Modular flow and the entropy of regions](#modular-flow-and-the-entropy-of-regions) | 4 |
 | [Supergravity vacua](#supergravity-vacua) | 8 |
@@ -48,7 +48,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 13 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **151** |
+| **Total** | **152** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
@@ -113,6 +113,7 @@ There is also a list of [corrections and withdrawn claims](#corrections-and-with
 
 ## Quantum energy inequalities and singularities
 
+- [Positive mass and curvature coupling in semiclassical gravity](https://github.com/arhancanli/quantavane-positive-mass-curvature-coupling) ([PDF](https://github.com/arhancanli/quantavane-positive-mass-curvature-coupling/blob/HEAD/paper/main.pdf)). Semiclassical gravity with free scalar fields coupled to curvature by ξRφ², any ξ and any masses with one common coupling, together with minimally coupled scalar, Dirac and Maxwell fields and classical matter obeying the dominant energy condition. With F = 1 − 8πG ξ⟨φ²⟩: if F has a positive lower bound and tends to 1 at infinity, and the metric and F vary only above a multiple of the Planck length (with a condition on ripples and a bound for one integral; solution and chart assumed), then M ≥ 0. The tool is the exact change to the metric Fg, known for classical fields since Bekenstein (1974). Without F > 0 there are exact initial data (ξ = 1, 1/6) with dust of positive density and negative mass; nothing is said about their evolution. Large-N equations of a quartic model at leading order. Constants are not computed. Version 1.0, December 2026.
 - [Radiation of a scalar field from Kerr black holes of any subextremal spin: signs of the rates, an adiabatic theorem, and the correction of the metric](https://github.com/arhancanli/quantavane-kerr-any-spin) ([PDF](https://github.com/arhancanli/quantavane-kerr-any-spin/blob/HEAD/paper/main.pdf)). One free massless scalar field on Kerr metrics, α = J/m², every |α| < 1. Late-time state: Unruh's state; the mean fluxes of energy and angular momentum are absolutely convergent sums over modes. Near extremality the heat F_E − Ω F_J is negative, so the horizon area grows and α falls if the parameters follow the rates. For the equations of the rates α tends to a number strictly between 0 and 1; one zero lies between 0.55 and 0.56 (interval arithmetic), and [0.55, 0.56] is trapping; that it is the only zero is not proved. Kerr metrics with slowly changing parameters, |α| up to a fixed bound below 1: the stress tensor follows Unruh's state, and the balance laws force these rates. New in version 2.0: on every subextremal Kerr metric the linearised Einstein equation with a stationary, axisymmetric, conserved source that is smooth across the horizon has such a solution if and only if both total fluxes vanish; and for every spin approximate solutions of the semiclassical Einstein equation from inside the horizon to null infinity along these metrics, for large mass. Known numerically: Page 1976; Chambers, Hiscock and Taylor 1997, 1998. Version 2.0, December 2026.
 - [Evaporating solutions of the spherically symmetric Einstein–Polyakov equations: existence up to the critical radius and the mass-loss law with explicit error bounds](https://github.com/arhancanli/quantavane-shrinking-hole-exact-model) ([PDF](https://github.com/arhancanli/quantavane-shrinking-hole-exact-model/blob/HEAD/paper/main.pdf)). A model: the spherically symmetric Einstein equation whose source is the two-dimensional Polyakov stress tensor of N fields divided by 4πr², with a collapsing light shell. For every mass the exact solution exists, outside the critical radius √K (K = Nħ/12π), until its single, shrinking apparent horizon approaches this radius. For M ≥ 11√K the mass obeys dm/du = −K/(64m²) with an explicit relative error of order K/m² after a transient, down to 11√K; next orders at infinity and at the horizon. Not a statement about four-dimensional quantum fields or about the end of the process. Version 1.0, December 2026.
 - [The renormalised source of gravitons on the Schwarzschild metric and the loss of mass at second order](https://github.com/arhancanli/quantavane-graviton-source-schwarzschild) ([PDF](https://github.com/arhancanli/quantavane-graviton-source-schwarzschild/blob/HEAD/paper/main.pdf)). Second order perturbation theory of gravity around a Schwarzschild black hole of mass M: the renormalised source built from free gravitons and ghosts in a static state of Unruh's type exists, is conserved and is smooth across the future horizon; its flux is half the classical flux of the state minus its mirror image in time and does not depend on the renormalisation or, outside the hole, on the linear covariant gauge. The spherical mean of the second order equation makes the mass fall at the rate computed by Page (3.8·10⁻⁶/M² in Planck units). Only for times in which the mass has hardly changed; no collapse; not a full theory of quantum gravity. Version 1.0, December 2026.
