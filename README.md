@@ -1,6 +1,6 @@
 # Quantavane: papers on quantum gravity and black holes
 
-This page lists every public paper of the project on quantum gravity, black holes and spacetime: 152 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
+This page lists every public paper of the project on quantum gravity, black holes and spacetime: 153 papers, as of 31 December 2026. Each line has the title of the paper, in some cases without the subtitle, with a link to its repository, the main result in plain words, and the version.
 
 **Author:** Arhan Canli, Quantavane ([quantavane.com](https://quantavane.com)).
 
@@ -32,7 +32,7 @@ The same list as a table: [`papers.csv`](papers.csv).
 
 | Topic | Papers |
 |---|---|
-| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 15 |
+| [Cosmic censorship and inner horizons](#cosmic-censorship-and-inner-horizons) | 16 |
 | [Black holes in higher dimensions](#black-holes-in-higher-dimensions) | 10 |
 | [Rotating black holes and massive spin-2 fields](#rotating-black-holes-and-massive-spin-2-fields) | 5 |
 | [Quadratic, Lovelock and other gravity](#quadratic-lovelock-and-other-gravity) | 7 |
@@ -48,12 +48,13 @@ The same list as a table: [`papers.csv`](papers.csv).
 | [Causal sets](#causal-sets) | 12 |
 | [Sums over spacetimes and solvable models](#sums-over-spacetimes-and-solvable-models) | 13 |
 | [Geometry and waves on closed manifolds](#geometry-and-waves-on-closed-manifolds) | 3 |
-| **Total** | **152** |
+| **Total** | **153** |
 
 There is also a list of [corrections and withdrawn claims](#corrections-and-withdrawn-claims).
 
 ## Cosmic censorship and inner horizons
 
+- [Necessary conditions for a Hadamard state at the inner horizon of a static, spherically symmetric black hole with a cosmological horizon](https://github.com/arhancanli/quantavane-static-inner-horizons) ([PDF](https://github.com/arhancanli/quantavane-static-inner-horizons/blob/HEAD/paper/main.pdf)). A free scalar field, m ≥ 0, on a given static, spherically symmetric metric with inner, event and cosmological horizons; no field equation is used for the metric. If a state is Hadamard outside, across the two outer horizons and in the interior and also across the inner horizon near one of its spheres, then in every mode the number of quanta arriving there is the Planck number for κ₋. This fails always for κ₋ = 0; for κ₋ > 0 it needs κ_c ≤ κ₋, one equation for each l and a real-analytic interior; three equal temperatures are in general not enough. The metrics for which it fails contain an open dense set and a neighbourhood of every Reissner–Nordström–de Sitter hole with Q ≠ 0. The conditions are only necessary: for metrics that satisfy them no regular state is known. Rotation and Λ = 0 are not treated. Version 1.0, December 2026.
 - [The state of a scalar field is singular at the inner horizon of every subextremal Kerr–de Sitter black hole](https://github.com/arhancanli/quantavane-kerr-de-sitter-singular-state) ([PDF](https://github.com/arhancanli/quantavane-kerr-de-sitter-singular-state/blob/HEAD/paper/main.pdf)). A free scalar field with μ² ≥ 0 on a fixed subextremal Kerr–de Sitter hole, a ≠ 0, in any state that is Hadamard outside, across the event and cosmological horizons and in the interior: it has no Hadamard extension across the inner horizon near any point of the axis or near any circle of constant latitude (rests on a theorem of Petersen and Vasy), and for μ² ≤ √2 Λ near no point (given a preprint of Hintz on mode stability, part of whose proof is computer algebra). This holds also where the mean energy flux vanishes. Kerr: the same near the axis for the Unruh state of the massless field, given a preprint of Häfner and Klein. Announced in more general form by Hollands, Wald and Zahn (2019), conjectured by Juárez-Aubry (2023). A statement on the state of a test field, not on the metric. Version 1.0, December 2026.
 - [The slow drift of the inner horizon of a charged black hole in semiclassical gravity](https://github.com/arhancanli/quantavane-inner-horizon-drift) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-drift/blob/HEAD/paper/main.pdf)). Spherically symmetric semiclassical gravity with the two-dimensional (Polyakov) stress tensor and an electric field: the area of the inner horizon grows linearly in time, at a slow rate given by a formula. An exponential law found earlier (Barceló, Boyanov, Carballo-Rubio, Garay) keeps the classical stress tensor fixed; for an electric field the exponential term cancels exactly. Static thermal holes at the inner horizon; the flux of a four-dimensional field near it for solutions that stay close to a resting hole. That a collapse leads to the starting data is only tested numerically. Version 1.0, December 2026.
 - [The state of a massive scalar field is singular at the inner horizon of every subextremal Reissner–Nordström–de Sitter black hole, also where the mean energy flux vanishes](https://github.com/arhancanli/quantavane-inner-horizon-singular-state) ([PDF](https://github.com/arhancanli/quantavane-inner-horizon-singular-state/blob/HEAD/paper/main.pdf)). For a free scalar field of any positive mass and charge Q ≠ 0, no state that is Hadamard near the event and the cosmological horizon has a Hadamard extension through the inner horizon, whatever the value of the mean energy flux. The mean flux does vanish for some of these holes, for squared masses near 2Λ/3 and small ΛM². An exact formula for the deviation from the thermal state of the inner horizon; holes that settle down. A wider statement was announced without proof by Hollands, Wald and Zahn (2019) and conjectured by Juárez-Aubry (2023); an example was computed by Klein and Zahn (2023). Version 1.0, December 2026.
